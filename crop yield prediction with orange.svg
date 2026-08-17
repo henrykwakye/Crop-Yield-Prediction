@@ -1,0 +1,3497 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="239.486mm" height="147.965mm"
+ viewBox="0 0 1187.66 734"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  version="1.2" baseProfile="tiny">
+<title>Qt SVG Document</title>
+<desc>Generated with Qt</desc>
+<defs>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient1">
+    <stop offset="0" stop-color="#ffe9cf" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#ffe9cf" stop-opacity="1" />
+    <stop offset="1" stop-color="#ffd39f" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient2">
+    <stop offset="0" stop-color="#ffe9cf" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#ffe9cf" stop-opacity="1" />
+    <stop offset="1" stop-color="#ffd39f" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient3">
+    <stop offset="0" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="1" stop-color="#ff9d5e" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient4">
+    <stop offset="0" stop-color="#fadde9" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#fadde9" stop-opacity="1" />
+    <stop offset="1" stop-color="#fac1d9" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient5">
+    <stop offset="0" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="1" stop-color="#c3f3f3" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient6">
+    <stop offset="0" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="1" stop-color="#ff9d5e" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient7">
+    <stop offset="0" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="1" stop-color="#c3f3f3" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient8">
+    <stop offset="0" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#ffceae" stop-opacity="1" />
+    <stop offset="1" stop-color="#ff9d5e" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient9">
+    <stop offset="0" stop-color="#fadde9" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#fadde9" stop-opacity="1" />
+    <stop offset="1" stop-color="#fac1d9" stop-opacity="1" />
+</radialGradient>
+<radialGradient gradientUnits="objectBoundingBox" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient10">
+    <stop offset="0" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="0.5" stop-color="#dbf3f3" stop-opacity="1" />
+    <stop offset="1" stop-color="#c3f3f3" stop-opacity="1" />
+</radialGradient>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<rect x="0" y="0" width="1187.66" height="734"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M177.893,152.759 C222.291,152.759 202.602,97 247,97 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="39.7344" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.405141,-0.914254,0.914254,0.405141,77.5757,235.179)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M177.893,169.241 C221.137,169.241 206.755,217 250,217 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="39.7344" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.517225,0.855849,-0.855849,0.517225,112.414,212.449)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M505,80 C565,80 794.436,165.933 854.436,165.933 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="33.5938" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Learner</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.95864,0.28462,-0.28462,0.95864,543.548,161.146)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M309.564,229.067 C369.564,229.067 203,476 263,476 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Remaining Data → Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.396228,-0.918152,0.918152,0.396228,149.236,469.099)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M577.893,262.241 C637.893,262.241 767,312 827,312 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="39.7344" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.967082,0.254464,-0.254464,0.967082,565.19,326.622)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M887.893,320.241 C947.893,320.241 972.107,482.759 1032.11,482.759 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="6.71875" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Model → Predictors</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.460085,0.887875,-0.887875,0.460085,862.029,420.484)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M321.54,461.754 C381.54,461.754 458.107,262.241 518.107,262.241 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data Sample → Additional Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.56485,-0.825194,0.825194,0.56485,265.776,483.542)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M324.594,470.972 C384.594,470.972 794.436,190.067 854.436,190.067 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data Sample → Test Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.858298,-0.513152,0.513152,0.858298,432.999,415.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M321.54,490.246 C351.329,490.246 511.9,492.463 673.391,494.696 M680.257,494.791 C841.748,497.024 1002.32,499.241 1032.11,499.241 M673.432,491.696 L673.349,497.696 M680.298,491.791 L680.215,497.791"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Remaining Data → Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999904,0.0138247,-0.0138247,0.999904,526.235,545.466)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M309.564,204.933 C369.564,204.933 792,178 852,178 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4.79688" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data Sample → Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.998445,-0.0557411,0.0557411,0.998445,435.133,245.788)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M312,217 C372,217 458.107,245.759 518.107,245.759 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data Sample → Primary Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.981173,0.193129,-0.193129,0.981173,258.765,270.295)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M887.893,303.759 C947.893,303.759 1062,310 1122,310 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="33.5938" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Learner</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.999358,0.0358229,-0.0358229,0.999358,861.267,356.602)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M324.594,481.028 C384.594,481.028 1064.44,322.067 1124.44,322.067 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Remaining Data → Test Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.977687,-0.210065,0.210065,0.977687,560.576,467.465)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#9cacb4" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M577.893,245.759 C637.893,245.759 1064.44,297.933 1124.44,297.933 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,-94.5,73.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="39.7344" y="14.7813" font-family="Segoe UI" font-size="10" font-weight="400" font-style="normal" 
+ >Data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.994299,0.106624,-0.106624,0.994299,709.295,318.14)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient1)" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,35.5,216.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,35.5,216.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABPUlEQVRYhe2WvUrEQBCAZzdCArZWSWNhwC6Q2TYYtr2XELTJU+hTpNHCIk1K21QXKyEQfIArrESwyY9CsMjaKMjB3SQmehb7wRY7zM8HuwsLoNFMg1EJvu+fcs4PxzTt+z4py3L1W0JLxtjJyL4vnPNFURTFT6RIISnlgxpAHMd3iKg+1ysiLsbO43PKR1EUmKb5dVT7AHCLiOc7EwIAcF336dvWAIArIcTlzoRs2+7XY0qpC0S8DsNwj6onE8ZSVdWmh3LWti0AwNYjnF2oaRruOM69lPI9CIIDwzB4mqbPWZaFSqkjqn52oSRJgvWY53nHeZ6vuq4j62e/Q5uwLOttSN6fCQ1FC1FoIQotRKGFKLQQhRai0EIU/05o0I+xrmtPCDF1lgcA+RxCN4yx5VQbAACl1OMcfTSabXwAOzh0SCOOwqMAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,35.5,216.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,53.5,234.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,226.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,226.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,226.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,242.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,242.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,83.3927,242.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >File</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,40.5313,267.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient2)" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,165.5,152.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,165.5,152.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaklEQVRYhe2XsWqEQBCGf48jhOjBWQSE3TZol4D7ABb3NvcCdml9gavvVba0ULh0199tzvKCCiGQmCIJJLKjkYAI2a/cmZ39YGcdBAyGv2G1F4QQEYBopPNllmXy+8JckxQ1TXM/ho1lWQDwQ2g2xsFDMEJ9TE5I19QAgCRJJBXLsuyZcz7zPO9CFy+K4uV4PL4JIS6pGnEcR4OEVquVdgMAuK4rgyBY2rZ9p4vXdb3b7/fnMAzJGhSTuzIj1MfkhMimzvNcUrE0TV2lVMkY0+YopeaHw8FFayy0iAYJBUGwpGJKqdL3/VfOuTbHcZwnAGVXDQpSiHrSAMAYk5xz8tlzzndVVZ27alBMroeMUB+TEyKberPZPFCx0+l04zhOvVgstDllWV5VVXWdpilZA8DtIKH1eq3dAHx8o34xXB+7hut2u9WuT+7KjFAfRqgP8pUJIbr2RT11B8+wL3RC8vOPcgzkWAcZ/g/vALZntFNc5CQAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,165.5,152.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,152.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,152.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,152.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#cdd5d9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,183.5,170.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Data Table</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,151.734,203.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient3)" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,272.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,272.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAErElEQVRYhe2XXUgbWRTH/zMxGpPJNtZUiokPgmyCggkkLz4ZbaBsK1LiQxUF8UUpPogKIlpoEZT6UNAHv16WgiirUAqprgq6GzGsXwmmiq1oRI2mWtC6+TRGMndfqmg2o23V0gf/MDDcc+45vzlzz70zwI1udDlR4QNarVYHQPeD8pssFovp9EBUBCcdIeTZj6ChKAoAzgDRPyLxt+gG6CL9dECRFjUA4MWLFyYum8ViCcjlcvru3bvRkew7OzvBra0tVqvVCrhi1NbW6r4JSK/XR5wAAHFxcSalUikRiUTqSHafz2dbWlr6V6PRcMbg0k/3ym6ALtJPB8S5qK1Wq4nLNjU1Fed0Oj0ymSyij9PpjNrc3IxD2LEQJt03ASmVSgmXzel0ehQKRUgul0f0YRjGBcBzXgwucQJxtTQAyGQyk1wu52x7mUxmGxkZITU1NepPnz5BIpEgGAyitrYWqamp3wf0PbLZbOjt7cXc3NyvRUVFwebmZjAMAwAIBAJoa2tDY2Mj6uvrrxdoaGgIbW1tKCgoQF1dHSQSiRCAkGVZvH79Grdu3YJer0d1dfUJ2Pr6OuLj4+9cGFyr1T7XaDTkPFkslr+9Xu8cIYR4PB6Sl5dHbDYbYVk23I/w+XwCgIyNjZ2xLS8vk+Li4i0ApafzX7rt19bWkJ+fD5VKhfX1dXz48AGEEBYANBoNNjY28P79e2RnZ5/MCQQCGB8fx8OHDw/S09PPAEX6hH1OCHlWUlLyjgtie3tbyjCMTywWHzgcDoFMJpPPz8+T/f19qr+/X2g2mw/8fj9Pr9fz+Xw+DQCfP38Ozs7OBkOhEFGr1fzExEQBAOTm5r57+/btSXNwrqHy8nIVl81qtZ4crvPz81hZWYHFYsHg4CAoikJmZqbQbrcHHA4Hvbu7C4FAgOTk5Oj79+9HA4DdbodQKERLS8s2IYScjn0lOzVFUairq0NZWRlomsbCwsKhQqGI2dvbA8MwSE1NRVNTEyYnJwEARqMRBwcHkEqlvPBYlwY6fkClUonW1lYAAMMwNCEE09PToCgKQ0NDaG5uxszMDACgsLAQnZ2dMBgMCWEFuroKud1u+Hw+AEBycjK/u7vb8/jxYxBCoFAoUFpaigcPHiAlJQXDw8MoKyuLGOvKKlRVVYVHjx6djBcWFv6SkJAAiqKgUCjQ1dWF2dlZrK6u4vbt23j69CmWlpa84RW69MbI4/EQCoUgEokwMTEBlmVB0zRMJpNPp9OJTifMycnB6OgoWJZFY2MjXC7XXng8TiCtVnseh+74hhCCw8ND9PT0QCAQgKZpvHnzBgaDQdTe3g4ejwexWIy0tDTk5eXh1atX6OjogFQqRUVFhbSkpGT3IiDTlz/KrxJFUTg6OrqTlZX1W2VlJe12u+NVKhVFUVTM4uKiMzMzMzgwMCDyer2JSUlJmwCSnjx5AoPBsN/b2+swm81/fXWy79C92NjYsZcvX44bjcZ/XC6X22w2D/j9fn9fX581GAxuGI1GU0ZGhhXA7wDu/e8BrwksOzY2tr6hoSGKx+MF1Gp1TFNTk3h0dNQO4A8AfwI4jDTxuoCOlfHl+ghgEIDnmvNdvf4DcYIOZzUYfiMAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,272.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,155.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,155.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,155.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,186.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,302.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,302.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,302.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,278.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,278.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,215.064,278.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,217.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,217.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,217.5,290.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Data Sampler</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,146.938,323.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient4)" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,361.5,135.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,361.5,135.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEM0lEQVRYhe1WX0hkVRz+fscZdebMdbyk5iYYQrgRtqjXYSxXKtkiCPZhox6WWsM/M8sMzFWpVn0oWAq1lyRy2lFHEEEiUILqyZeVDVro3lZwfVDcDVFWLaKkpYa5ek8PzizjjDPM+q8XP5iHe34f3/nu73z3Nwc4xSlOcbygk9rI4/FYGWNVjLH1YDC4kY7HTsKMz+dz2Gy2n/Ly8n6xWq2rgUDg3XRcy0kYKiwsvAxASdhzAMDE/2bIbreDKLt0HMpQW1tbPRGdF0L8ODo6ejsdT5blScMwPNjt0jYRXUvHPXCoOzo6LhHRVPxZCPHm4ODgNAB4PJ6inJycjwA8TUTjwWBwOhQKWU3TrDJNc93v929UV1cXMsZ8pmkG5+bm/orrHLhDkiQ1Jy01A5gGgIKCggkAr8fWL3Z1db3g9XpvA7jjcrlKa2trB4joKgCHxWK5D+DrQxvinK8kLa0k1BoTM0NEDXV1db8JIT4wTfM9IrIA+AZAv6Zp84kiBzYky/L1aDT6DIBGALdyc3Ovx2sOh+MWYh3a2trC7Ozsq0KIfgDbQohxxthnmqbd30836wz5fL5S0zTPmKZ5d3h42MjEDYVCRcvLy8GFhYXGzc3NJwE8JKIbQojP3W63yKSTlSFVVa8IIcLY7ai+vb39cjAYfLgfV1GU1wD0AHgJwB8AvohGo1/Oz8//qarqFQCPdAzDSNHJ6sg45/0JXAXAZQDDCRRWV1d3SQjRHauvAugEMKLr+j+PobO/ofb29koAGBkZWYoJ7akLIXYVFcUqhHiHiD4UQjwLYJGIWoUQE7qupxxHOp1EpPyXqap6w2azLdpstsVAIPAVADgcjmuc823OOTjn+tra2reKogQYY6tENMYYIyJ6S9f15zRNG6upqVHa29vfb2trq0/UTtaRZXkyef89Gerp6akkosWktzjb19e3NDQ0VPrgwYPKmZmZV3Z2dvwAipxOJ5WXl0OW5UeDMdPABIChoaFSxtgZxthdr9eb0sU9RyZJUkobiQgul6s0HA53xocZEf2gKIpcUlJyPoHaDGA608AEAL/fvwEgu+tHb2/vEuc8FGspIpHI5NTUVKdpmr8SUReA7wFUa5p2saKi4k6cF/utALsDc7/1bJES6o6OjqvNzc3fLS8veyORyNtIM8zSDcZMAzMb7MmQoijPE9GnQog3APxrtVrHDcP4RNf19TinpaVFslqtZw3DWBwbG/v7cTbLBnuOjIieEEK8WFZWtlFfX8/dbrenoaHhQryuquo5SZLu5efn/yxJ0j1VVc8dqyFN0242NTV9XFVV9ZTT6QTn3OJwOAbidbvd3s05L45lo9hut3cftaGUDDmdTiPd7S75K8z2FngoQ5lud3a7vR/ABQDFAH4H0H/UhvZ9xeTbXWItHA5LpmlWMsaWWltbjzzUpzjFKY4b/wFRIqY8k7fA4wAAAABJRU5ErkJggg==" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,361.5,135.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-21.3673,-20.352 -21.8384,-19.8459 -22.3086,-19.3029 C-22.851,-18.6767 -23.7983,-18.6087 -24.4245,-19.1511 C-25.0507,-19.6934 -25.1187,-20.6407 -24.5764,-21.2669 C-24.071,-21.8505 -23.5266,-22.4354 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 M-26.0079,-13.9354 C-26.3504,-13.2977 -26.6582,-12.6709 -26.9545,-12.0068 C-27.292,-11.2502 -28.1789,-10.9105 -28.9355,-11.2481 C-29.692,-11.5856 -30.0317,-12.4725 -29.6942,-13.2291 C-29.3753,-13.9437 -29.0192,-14.669 -28.651,-15.3546 C-28.259,-16.0845 -27.3497,-16.3584 -26.6198,-15.9665 C-25.89,-15.5746 -25.616,-14.6652 -26.0079,-13.9354 M-28.9579,-5.65954 C-29.1003,-4.92668 -29.2115,-4.21234 -29.2992,-3.46158 C-29.3953,-2.63874 -30.1403,-2.04963 -30.9631,-2.14575 C-31.7859,-2.24187 -32.3751,-2.98683 -32.2789,-3.80966 C-32.1846,-4.61725 -32.056,-5.4436 -31.9029,-6.23158 C-31.7449,-7.04481 -30.9576,-7.57601 -30.1444,-7.41804 C-29.3312,-7.26007 -28.8,-6.47276 -28.9579,-5.65954 M-29.2992,3.46158 C-29.2115,4.21234 -29.1003,4.92668 -28.9579,5.65954 C-28.8,6.47276 -29.3312,7.26007 -30.1444,7.41804 C-30.9576,7.57601 -31.7449,7.04481 -31.9029,6.23158 C-32.056,5.4436 -32.1846,4.61725 -32.2789,3.80966 C-32.3751,2.98683 -31.7859,2.24187 -30.9631,2.14575 C-30.1403,2.04963 -29.3953,2.63874 -29.2992,3.46158 M-26.9545,12.0068 C-26.6582,12.6709 -26.3504,13.2977 -26.0079,13.9354 C-25.616,14.6652 -25.89,15.5746 -26.6198,15.9665 C-27.3497,16.3584 -28.259,16.0845 -28.651,15.3546 C-29.0192,14.669 -29.3753,13.9437 -29.6942,13.2291 C-30.0317,12.4725 -29.692,11.5856 -28.9355,11.2481 C-28.1789,10.9105 -27.292,11.2502 -26.9545,12.0068 M-22.3086,19.3029 C-21.8384,19.8459 -21.3673,20.352 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-23.5266,22.4354 -24.071,21.8505 -24.5764,21.2669 C-25.1187,20.6407 -25.0507,19.6934 -24.4245,19.1511 C-23.7983,18.6087 -22.851,18.6767 -22.3086,19.3029 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#cdd5d9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-21.3673,-20.352 -21.8384,-19.8459 -22.3086,-19.3029 C-22.851,-18.6767 -23.7983,-18.6087 -24.4245,-19.1511 C-25.0507,-19.6934 -25.1187,-20.6407 -24.5764,-21.2669 C-24.071,-21.8505 -23.5266,-22.4354 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 M-26.0079,-13.9354 C-26.3504,-13.2977 -26.6582,-12.6709 -26.9545,-12.0068 C-27.292,-11.2502 -28.1789,-10.9105 -28.9355,-11.2481 C-29.692,-11.5856 -30.0317,-12.4725 -29.6942,-13.2291 C-29.3753,-13.9437 -29.0192,-14.669 -28.651,-15.3546 C-28.259,-16.0845 -27.3497,-16.3584 -26.6198,-15.9665 C-25.89,-15.5746 -25.616,-14.6652 -26.0079,-13.9354 M-28.9579,-5.65954 C-29.1003,-4.92668 -29.2115,-4.21234 -29.2992,-3.46158 C-29.3953,-2.63874 -30.1403,-2.04963 -30.9631,-2.14575 C-31.7859,-2.24187 -32.3751,-2.98683 -32.2789,-3.80966 C-32.1846,-4.61725 -32.056,-5.4436 -31.9029,-6.23158 C-31.7449,-7.04481 -30.9576,-7.57601 -30.1444,-7.41804 C-29.3312,-7.26007 -28.8,-6.47276 -28.9579,-5.65954 M-29.2992,3.46158 C-29.2115,4.21234 -29.1003,4.92668 -28.9579,5.65954 C-28.8,6.47276 -29.3312,7.26007 -30.1444,7.41804 C-30.9576,7.57601 -31.7449,7.04481 -31.9029,6.23158 C-32.056,5.4436 -32.1846,4.61725 -32.2789,3.80966 C-32.3751,2.98683 -31.7859,2.24187 -30.9631,2.14575 C-30.1403,2.04963 -29.3953,2.63874 -29.2992,3.46158 M-26.9545,12.0068 C-26.6582,12.6709 -26.3504,13.2977 -26.0079,13.9354 C-25.616,14.6652 -25.89,15.5746 -26.6198,15.9665 C-27.3497,16.3584 -28.259,16.0845 -28.651,15.3546 C-29.0192,14.669 -29.3753,13.9437 -29.6942,13.2291 C-30.0317,12.4725 -29.692,11.5856 -28.9355,11.2481 C-28.1789,10.9105 -27.292,11.2502 -26.9545,12.0068 M-22.3086,19.3029 C-21.8384,19.8459 -21.3673,20.352 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-23.5266,22.4354 -24.071,21.8505 -24.5764,21.2669 C-25.1187,20.6407 -25.0507,19.6934 -24.4245,19.1511 C-23.7983,18.6087 -22.851,18.6767 -22.3086,19.3029 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,379.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,410.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,410.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,410.5,153.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Linear Regression</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,329.023,186.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient5)" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,770.5,233.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,770.5,233.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACf0lEQVRYhe2WTWtTQRSGnzN3KFY3fuCmIAihKq2EpLehBjdB0J2gi2IpKGRbcNsf4EIL4k7Ez53i1qX+AIUS7i2F0taqXViaKNqKCbhIdI6bpnQheu80Rhd5d3PmzDsPZ87cO9BTT7uTdMqoVCrtqdfrl4HvIvI4iqKWj4/tFFCj0bgnIlcAVHUEuOrjY3wBxsfHg1wuN7gjVNw2NeaUr68vkKyurr4MgmAlDMMZAFV90J5U1UddBQrDsB/Ibg3HAOI4vhkEwXERyURRdNcXKPBZVKvVWgMDAytAU1Wv1Wq1GsD6+vpGtVr94gsDHbhl2Wx2n7V2MgiC55VKZW23ft5N3Za1dlJE7qvq9d16dQRIRF4AT0TkYQd4/j9591A+nx8SkTsishhF0RTA6OjobefcSVWdmpubW/Tx9T4ya+2miFRVdagdU9VjIlK11m76+noDVSqVD0AMfNsR/grEW3PdBdpSBnjfHqjqhogM/ib/7wKJyJCILG2bGfNaVYf/CVCxWOxX1TFgaUd4ASiEYbi360CtVuss0GetnW/HVHUB6APOdR1IVSeAyuzs7Md2LIqiGvBOVS91FSiXy+0HLgLPfgH6SkQuFIvFgz7eXi9Ga21ZVfcAn0ZGRs4bYw6oakZETqvqGUCazWYZuJXWO/WXulQq2Uaj8QY4+ofUNSCT9m2d+sjq9Xo5AQzAEVUtp/VPVaF8Pn/YGLMMJO2PDeBEFEWfk+6RqkLGmBspYAAOATNp9khcoUKhMOycmyf9s/eHcy6b9O+fuELOuWkPGIDAGDOdNDnNkS17wACgqitJc9M0tQnDcEJVB40xidY55xR4G8fxU8Cl2Kunnrz1E45q4Sn9FY8zAAAAAElFTkSuQmCC" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,770.5,233.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,239.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,239.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,239.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,263.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,263.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,759.936,263.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,757.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,757.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,757.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#cdd5d9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,788.5,251.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Test and Score</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,746.219,284.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient6)" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,181.5,531.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,181.5,531.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAErElEQVRYhe2XXUgbWRTH/zMxGpPJNtZUiokPgmyCggkkLz4ZbaBsK1LiQxUF8UUpPogKIlpoEZT6UNAHv16WgiirUAqprgq6GzGsXwmmiq1oRI2mWtC6+TRGMndfqmg2o23V0gf/MDDcc+45vzlzz70zwI1udDlR4QNarVYHQPeD8pssFovp9EBUBCcdIeTZj6ChKAoAzgDRPyLxt+gG6CL9dECRFjUA4MWLFyYum8ViCcjlcvru3bvRkew7OzvBra0tVqvVCrhi1NbW6r4JSK/XR5wAAHFxcSalUikRiUTqSHafz2dbWlr6V6PRcMbg0k/3ym6ALtJPB8S5qK1Wq4nLNjU1Fed0Oj0ymSyij9PpjNrc3IxD2LEQJt03ASmVSgmXzel0ehQKRUgul0f0YRjGBcBzXgwucQJxtTQAyGQyk1wu52x7mUxmGxkZITU1NepPnz5BIpEgGAyitrYWqamp3wf0PbLZbOjt7cXc3NyvRUVFwebmZjAMAwAIBAJoa2tDY2Mj6uvrrxdoaGgIbW1tKCgoQF1dHSQSiRCAkGVZvH79Grdu3YJer0d1dfUJ2Pr6OuLj4+9cGFyr1T7XaDTkPFkslr+9Xu8cIYR4PB6Sl5dHbDYbYVk23I/w+XwCgIyNjZ2xLS8vk+Li4i0ApafzX7rt19bWkJ+fD5VKhfX1dXz48AGEEBYANBoNNjY28P79e2RnZ5/MCQQCGB8fx8OHDw/S09PPAEX6hH1OCHlWUlLyjgtie3tbyjCMTywWHzgcDoFMJpPPz8+T/f19qr+/X2g2mw/8fj9Pr9fz+Xw+DQCfP38Ozs7OBkOhEFGr1fzExEQBAOTm5r57+/btSXNwrqHy8nIVl81qtZ4crvPz81hZWYHFYsHg4CAoikJmZqbQbrcHHA4Hvbu7C4FAgOTk5Oj79+9HA4DdbodQKERLS8s2IYScjn0lOzVFUairq0NZWRlomsbCwsKhQqGI2dvbA8MwSE1NRVNTEyYnJwEARqMRBwcHkEqlvPBYlwY6fkClUonW1lYAAMMwNCEE09PToCgKQ0NDaG5uxszMDACgsLAQnZ2dMBgMCWEFuroKud1u+Hw+AEBycjK/u7vb8/jxYxBCoFAoUFpaigcPHiAlJQXDw8MoKyuLGOvKKlRVVYVHjx6djBcWFv6SkJAAiqKgUCjQ1dWF2dlZrK6u4vbt23j69CmWlpa84RW69MbI4/EQCoUgEokwMTEBlmVB0zRMJpNPp9OJTifMycnB6OgoWJZFY2MjXC7XXng8TiCtVnseh+74hhCCw8ND9PT0QCAQgKZpvHnzBgaDQdTe3g4ejwexWIy0tDTk5eXh1atX6OjogFQqRUVFhbSkpGT3IiDTlz/KrxJFUTg6OrqTlZX1W2VlJe12u+NVKhVFUVTM4uKiMzMzMzgwMCDyer2JSUlJmwCSnjx5AoPBsN/b2+swm81/fXWy79C92NjYsZcvX44bjcZ/XC6X22w2D/j9fn9fX581GAxuGI1GU0ZGhhXA7wDu/e8BrwksOzY2tr6hoSGKx+MF1Gp1TFNTk3h0dNQO4A8AfwI4jDTxuoCOlfHl+ghgEIDnmvNdvf4DcYIOZzUYfiMAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,181.5,531.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,168.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,199.5,549.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,535.254)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,535.254)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,535.254)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,544.472)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,544.472)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,544.472)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,563.746)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,563.746)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,227.04,563.746)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,554.528)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,554.528)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,230.094,554.528)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Validation &amp; Testing</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="45.7813" y="32.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >data</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,142.055,582.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient7)" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,949.5,546.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,949.5,546.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC80lEQVRYhe2Xv2sUaRjHP++Mm42GDXEPsoKFa2GisdiFBK7YykYsshts9p8QDqwOSxtzaHFXHAc2dqYIB0tmA4ErFPFHMDGbtUggQS6wISsa4mUyzQwz+z7XZOQInjP7I91+y+f5Ps/zgfflfWagr776Ol2pTorm5+fNwcHBoojcVkr9CFw8Tu2JyFulVMV13Wq5XG6dOpBlWTeB34BrEdZN4G6pVPrr1IAsy/oZeAAYYSyRSDA2NkY6ncZ1Xfb399nb28P3fQAtIvdmZmYe9hyoWq3eEZHf/y+fyWTI5XIkk0l832djY4Pd3d0wfadUKv3RM6BqtZoTkXfAme/5kskk+Xye0dFRALa2ttje3gYIlFJTxWLxfdQsI8oAICK/RMEAeJ7HysoKzWYTgPHx8RDuzHGPSEUCVSqVLHArTjMAEWF9fZ3Dw0MAJiYmwtQty7Iudw1kmmYxLkworTX1eh2tNalUiuHh4TA10zUQcL1dIADHcb5e6pGRkTAc9VTEArrQCRDAzs4OAAMDA2Eo0wsgp1Mgx3GwbRvP88LQYddASqndKM/3dHBwgG3bAIhIZK9IIK31826AGo0GR0dHACilIntFAnme9wz41CmQ43w98U+u677oGqhcLrdE5H6nQKFE5H6c7R/rpa7Vao9F5GUXPK9qtdrjOMbYy3VxcfH88X3KtQnz3jCMG9PT0//EMZtxu87NzbmNRuNsEATnstnspSi/1tpfWlp6tbCw8GR2dvZ13DltfQ9NTk6uA/lEIrFdKBQ+T01NTQwNDaX/62k2m38vLy83Njc3r2mtM8CHtbW1Kz0HKhQKKdd1v3Bi6yulHNM0m0opIwiCtIj8cKJUWq1Wul6vRz6KEPNSA7iue/ckDICIpIIgGPd9/8o3YACUaZo/xZ0TGwjQbXhPyo9rjA1k2/Yj4CkgbYC0gD9TqdSvcQva/uvI5/NZ0zRLSqnrwFURuQqMHPc6Aj4qpTZE5I1hGJXV1dWudmFfffXVa/0LHVYrsR2/Y8QAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,949.5,546.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,556.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,556.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,556.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,572.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,572.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,937.607,572.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#cdd5d9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,967.5,564.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Predictions</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,934.242,597.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient8)" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,435.5,309.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,435.5,309.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADnklEQVRYhe2WT2gbRxTG32y1EquVRBuVEG8Xi1qh2GpyKFpZ0Na0h9on02vSXkvpSdCTDyZnH3zVpeTUW2N6MWFPdguNjU2RV6CDsxZpZHrYqsFo+0falbDGO9NLNt3Eb6waUlcUfyCY934zvE+ap5kBuNTZIi8mDMP4mHNeuJDihNiWZd2P5mLIvE8B4NZFGAKANQAYaQgAAKrV6gNN02SMbWxs/KbrulQoFF7FuG3bfziOwxYWFq5gvN1u00ql8gHGhIaKxeIb8Xj8Osamp6d/yOfzsqZp72JcluWdVCpFc7kcyicmJh6L6koi8F9p7AwJt2wwGPRisdgTjPX7fcn3/YAxhnLf94N+vy+J+GAw6J3bULVaHciy3MWY67pvb21tHWcyGZR3u93rlNJEo9FwMU4pHZzb0NLS0lVRU29vb4dN/R7G2+32TqvVonNzcx9ifDgcSuvr62jdseuhS0OjJOyhlZWV37PZ7A7Gms2mlEqlmK7rKHcch3meJzUaDZS7rhs/tyHTNEtPhx1CyCdhnnN+GwA+i0z9nBDy89NxnnP+VQhqtdpdAPg2svYbAHhdVPNMQxEdW5b1XRgUi0UjCgkhP1qWtQ8AUCqVOpzzZ4xz/lO9Xo+uPR5V7JQhzvkXkiR9GcYnJydBlFNKq4lE4uswVlW1Exnv+74/EcaMsefOKcbYO7FY7JVIfOo8OvUeQiSVSqWrYeD7vmfbthfGs7OzWc65DABACKG1Wu3ZYVgoFFKqqqbCeG9v7wgA2JnFRrkpl8saY+zX8KMoyp0oD4Lg+5AFQfAgyhRFuRNdWy6XtVH1Tm2ZYRg3AOBapOBzTcg5zxmG8VEkTkWwGmWMsRwhf29CEATvG4bRicx/EvZfKOwJe49zfmtxcXEvm80OsW9xcHDA0uk06LqO/sKO47BerwczMzMod103bppmiRCyZlnW7SgT/suWl5dfewl32RzGh8PhY9M00bpjd1JfGholYQ+trq4eybKMnhmu696UZfk4k8k8wni3232TUprY3d1FOaW0AwBofwoNVSoVJZ1OZzC2ubn5cGpqCvL5/FsYb7Vajw4PD2F+fh7lvV7PFz3QhIYURUlLknQNY8lksqmqqiziqqq2kskkFXFFUTwsDzCGPTR2hoRbVq/Xf9E07QhjzWbT8zxPopTuYty27T8dx2GTk5Mob7fbFARNLbw6REZfpv7R1cEYWyOE7L+Y/zfEGHt4EXX+X/oLipOk5JzFcuIAAAAASUVORK5CYII=" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,435.5,309.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,423.607,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,453.5,327.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,335.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,483.393,319.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Concatenate</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,416.305,360.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient9)" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,745.5,367.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,745.5,367.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEM0lEQVRYhe1WX0hkVRz+fscZdebMdbyk5iYYQrgRtqjXYSxXKtkiCPZhox6WWsM/M8sMzFWpVn0oWAq1lyRy2lFHEEEiUILqyZeVDVro3lZwfVDcDVFWLaKkpYa5ek8PzizjjDPM+q8XP5iHe34f3/nu73z3Nwc4xSlOcbygk9rI4/FYGWNVjLH1YDC4kY7HTsKMz+dz2Gy2n/Ly8n6xWq2rgUDg3XRcy0kYKiwsvAxASdhzAMDE/2bIbreDKLt0HMpQW1tbPRGdF0L8ODo6ejsdT5blScMwPNjt0jYRXUvHPXCoOzo6LhHRVPxZCPHm4ODgNAB4PJ6inJycjwA8TUTjwWBwOhQKWU3TrDJNc93v929UV1cXMsZ8pmkG5+bm/orrHLhDkiQ1Jy01A5gGgIKCggkAr8fWL3Z1db3g9XpvA7jjcrlKa2trB4joKgCHxWK5D+DrQxvinK8kLa0k1BoTM0NEDXV1db8JIT4wTfM9IrIA+AZAv6Zp84kiBzYky/L1aDT6DIBGALdyc3Ovx2sOh+MWYh3a2trC7Ozsq0KIfgDbQohxxthnmqbd30836wz5fL5S0zTPmKZ5d3h42MjEDYVCRcvLy8GFhYXGzc3NJwE8JKIbQojP3W63yKSTlSFVVa8IIcLY7ai+vb39cjAYfLgfV1GU1wD0AHgJwB8AvohGo1/Oz8//qarqFQCPdAzDSNHJ6sg45/0JXAXAZQDDCRRWV1d3SQjRHauvAugEMKLr+j+PobO/ofb29koAGBkZWYoJ7akLIXYVFcUqhHiHiD4UQjwLYJGIWoUQE7qupxxHOp1EpPyXqap6w2azLdpstsVAIPAVADgcjmuc823OOTjn+tra2reKogQYY6tENMYYIyJ6S9f15zRNG6upqVHa29vfb2trq0/UTtaRZXkyef89Gerp6akkosWktzjb19e3NDQ0VPrgwYPKmZmZV3Z2dvwAipxOJ5WXl0OW5UeDMdPABIChoaFSxtgZxthdr9eb0sU9RyZJUkobiQgul6s0HA53xocZEf2gKIpcUlJyPoHaDGA608AEAL/fvwEgu+tHb2/vEuc8FGspIpHI5NTUVKdpmr8SUReA7wFUa5p2saKi4k6cF/utALsDc7/1bJES6o6OjqvNzc3fLS8veyORyNtIM8zSDcZMAzMb7MmQoijPE9GnQog3APxrtVrHDcP4RNf19TinpaVFslqtZw3DWBwbG/v7cTbLBnuOjIieEEK8WFZWtlFfX8/dbrenoaHhQryuquo5SZLu5efn/yxJ0j1VVc8dqyFN0242NTV9XFVV9ZTT6QTn3OJwOAbidbvd3s05L45lo9hut3cftaGUDDmdTiPd7S75K8z2FngoQ5lud3a7vR/ABQDFAH4H0H/UhvZ9xeTbXWItHA5LpmlWMsaWWltbjzzUpzjFKY4b/wFRIqY8k7fA4wAAAABJRU5ErkJggg==" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,745.5,367.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,732.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,732.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,732.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C28.7863,-17.1756 32.5,-8.88087 32.5,0 C32.5,8.88087 28.7863,17.1756 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C26.2741,15.4452 29.5,8.23995 29.5,0 C29.5,-8.23995 26.2741,-15.4452 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,763.5,385.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,393.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,393.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,393.741)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,377.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,377.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,793.393,377.259)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Linear Regression final</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,700.164,418.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ecf9ff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="url(#gradient10)" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M24,0 C24,13.2548 13.2548,24 0,24 C-13.2548,24 -24,13.2548 -24,0 C-24,-13.2548 -13.2548,-24 0,-24 C13.2548,-24 24,-13.2548 24,0 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1040.5,365.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1040.5,365.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<image x="0" y="0" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACf0lEQVRYhe2WTWtTQRSGnzN3KFY3fuCmIAihKq2EpLehBjdB0J2gi2IpKGRbcNsf4EIL4k7Ez53i1qX+AIUS7i2F0taqXViaKNqKCbhIdI6bpnQheu80Rhd5d3PmzDsPZ87cO9BTT7uTdMqoVCrtqdfrl4HvIvI4iqKWj4/tFFCj0bgnIlcAVHUEuOrjY3wBxsfHg1wuN7gjVNw2NeaUr68vkKyurr4MgmAlDMMZAFV90J5U1UddBQrDsB/Ibg3HAOI4vhkEwXERyURRdNcXKPBZVKvVWgMDAytAU1Wv1Wq1GsD6+vpGtVr94gsDHbhl2Wx2n7V2MgiC55VKZW23ft5N3Za1dlJE7qvq9d16dQRIRF4AT0TkYQd4/j9591A+nx8SkTsishhF0RTA6OjobefcSVWdmpubW/Tx9T4ya+2miFRVdagdU9VjIlK11m76+noDVSqVD0AMfNsR/grEW3PdBdpSBnjfHqjqhogM/ib/7wKJyJCILG2bGfNaVYf/CVCxWOxX1TFgaUd4ASiEYbi360CtVuss0GetnW/HVHUB6APOdR1IVSeAyuzs7Md2LIqiGvBOVS91FSiXy+0HLgLPfgH6SkQuFIvFgz7eXi9Ga21ZVfcAn0ZGRs4bYw6oakZETqvqGUCazWYZuJXWO/WXulQq2Uaj8QY4+ofUNSCT9m2d+sjq9Xo5AQzAEVUtp/VPVaF8Pn/YGLMMJO2PDeBEFEWfk+6RqkLGmBspYAAOATNp9khcoUKhMOycmyf9s/eHcy6b9O+fuELOuWkPGIDAGDOdNDnNkS17wACgqitJc9M0tQnDcEJVB40xidY55xR4G8fxU8Cl2Kunnrz1E45q4Sn9FY8zAAAAAElFTkSuQmCC" />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1040.5,365.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M-20.8597,-20.8597 C-26.2741,-15.4452 -29.5,-8.23995 -29.5,0 C-29.5,8.23995 -26.2741,15.4452 -20.8597,20.8597 C-20.2739,21.4454 -20.2739,22.3952 -20.8597,22.981 C-21.4454,23.5668 -22.3952,23.5668 -22.981,22.981 C-28.7863,17.1756 -32.5,8.88087 -32.5,0 C-32.5,-8.88087 -28.7863,-17.1756 -22.981,-22.981 C-22.3952,-23.5668 -21.4454,-23.5668 -20.8597,-22.981 C-20.2739,-22.3952 -20.2739,-21.4454 -20.8597,-20.8597 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1027.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1027.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1027.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,395.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,395.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,395.567)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,371.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,371.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<circle cx="0" cy="0" r="3.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1029.94,371.433)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#9cacb4" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#cdd5d9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M22.981,-22.981 C23.5266,-22.4354 24.071,-21.8505 24.5764,-21.2669 C25.1187,-20.6407 25.0507,-19.6934 24.4245,-19.1511 C23.7983,-18.6087 22.851,-18.6767 22.3086,-19.3029 C21.8384,-19.8459 21.3673,-20.352 20.8597,-20.8597 C20.2739,-21.4454 20.2739,-22.3952 20.8597,-22.981 C21.4454,-23.5668 22.3952,-23.5668 22.981,-22.981 M28.651,-15.3546 C29.0192,-14.669 29.3753,-13.9437 29.6942,-13.2291 C30.0317,-12.4725 29.692,-11.5856 28.9355,-11.2481 C28.1789,-10.9105 27.292,-11.2502 26.9545,-12.0068 C26.6582,-12.6709 26.3504,-13.2977 26.0079,-13.9354 C25.616,-14.6652 25.89,-15.5746 26.6198,-15.9665 C27.3497,-16.3584 28.259,-16.0845 28.651,-15.3546 M31.9029,-6.23158 C32.056,-5.4436 32.1846,-4.61725 32.2789,-3.80966 C32.3751,-2.98683 31.7859,-2.24187 30.9631,-2.14575 C30.1403,-2.04963 29.3953,-2.63874 29.2992,-3.46158 C29.2115,-4.21234 29.1003,-4.92668 28.9579,-5.65954 C28.8,-6.47276 29.3312,-7.26007 30.1444,-7.41804 C30.9576,-7.57601 31.7449,-7.04481 31.9029,-6.23158 M32.2789,3.80966 C32.1846,4.61725 32.056,5.4436 31.9029,6.23158 C31.7449,7.04481 30.9576,7.57601 30.1444,7.41804 C29.3312,7.26007 28.8,6.47276 28.9579,5.65954 C29.1003,4.92668 29.2115,4.21234 29.2992,3.46158 C29.3953,2.63874 30.1403,2.04963 30.9631,2.14575 C31.7859,2.24187 32.3751,2.98683 32.2789,3.80966 M29.6942,13.2291 C29.3753,13.9437 29.0192,14.669 28.651,15.3546 C28.259,16.0845 27.3497,16.3584 26.6198,15.9665 C25.89,15.5746 25.616,14.6652 26.0079,13.9354 C26.3504,13.2977 26.6582,12.6709 26.9545,12.0068 C27.292,11.2502 28.1789,10.9105 28.9355,11.2481 C29.692,11.5856 30.0317,12.4725 29.6942,13.2291 M24.5764,21.2669 C24.071,21.8505 23.5266,22.4354 22.981,22.981 C22.3952,23.5668 21.4454,23.5668 20.8597,22.981 C20.2739,22.3952 20.2739,21.4454 20.8597,20.8597 C21.3673,20.352 21.8384,19.8459 22.3086,19.3029 C22.851,18.6767 23.7983,18.6087 24.4245,19.1511 C25.0507,19.6934 25.1187,20.6407 24.5764,21.2669 "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1058.5,383.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="16.9375" font-family="Segoe UI" font-size="12" font-weight="400" font-style="normal" 
+ >Test and Score final</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,1003.36,416.5)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="15.75" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+</svg>
